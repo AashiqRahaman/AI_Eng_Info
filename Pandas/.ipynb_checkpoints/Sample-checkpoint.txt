@@ -1,0 +1,11 @@
+Problem Statement:
+Click here to find the rainfall dataset that is to be considered for the exercise.. This data contains region(district) wise rainfall across India. 
+
+Import the data into Python environment as a Pandas DataFrame.
+Check for missing values, if any and drop the corresponding rows.
+Find the district that gets the highest annual rainfall.
+Display the top 5 states that get the highest annual rainfall.
+Drop the columns 'Jan-Feb', 'Mar-May', 'Jun-Sep', 'Oct-Dec'.
+Display the state-wise mean rainfall for all the months using a pivot table.
+Display the count of districts in each state.
+For each state, display the district that gets the highest rainfall in May. Also display the recorded rainfall.
