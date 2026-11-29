@@ -13,13 +13,22 @@ from typing import TypedDict, Optional
 # -------------------------------------------------------------------
 # LLM SETUP
 # -------------------------------------------------------------------
+from dotenv import load_dotenv
+import os
+from langchain_openai import ChatOpenAI
+
+load_dotenv()
+groq_api_key = os.getenv("GROQ_API_KEY")
+groq_base_model = os.getenv("GROQ_BASE_URL")
+gemini_api_key = os.getenv("GEMINI_API_KEY")
+gemini_base_url = os.getenv("GEMINI_BASE_URL")
+gemini_embedding_model =  "models/gemini-embedding-001"
+
 def get_llm():
     # Active LLM: AWS Bedrock Cohere Command R+
-    return ChatBedrockConverse(
-        model="cohere.command-r-plus-v1:0",
-        max_tokens=512,
-        region_name="us-east-1"
-    )
+    return ChatOpenAI(model="openai/gpt-oss-120b",
+                      api_key=groq_api_key,
+                      base_url=groq_base_model)
     
 llm = get_llm()
 
